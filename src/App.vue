@@ -7,6 +7,8 @@
 
 export default {
   name: 'App',
-  created () {}
+  created () {
+    window.mainVue = this
+  }
 }
 </script>
