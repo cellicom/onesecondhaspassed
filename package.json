@@ -1,8 +1,10 @@
 {
   "name": "onesecondhaspassed",
   "version": "0.0.1",
-  "description": "One Second Has Passed - Useless Web",
-  "productName": "One Second Has Passed - Useless Web",
+  "build": "001",
+  "cordovaId": "online.onesecondhaspassed.app",
+  "description": "IT'S USELESS WEB!",
+  "productName": "One Second Has Passed",
   "author": "Angelo Marano <marano.angelo@gmail.com>",
   "private": true,
   "scripts": {
