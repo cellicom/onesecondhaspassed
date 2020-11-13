@@ -25,6 +25,12 @@
           icon="share"
           @click="doShare(link.url)">
         </q-btn>
+        <q-btn
+          color="yellow"
+          flat
+          icon="mdi-google-play"
+          @click="openURL(link.playstore)">
+        </q-btn>
       </q-toolbar>
       <template v-if="seconds > 0">
         <div class="q-pa-md absolute-bottom bg-subtitle">
@@ -59,6 +65,7 @@ export default {
     return {
       app: {},
       link: {
+        playstore: 'https://play.google.com/store/apps/details?id=online.onesecondhaspassed.app',
         donate: 'https://www.paypal.com/paypalme/cellicom',
         url: 'http://onesecondhaspassed.online',
         facebook: 'https://www.facebook.com/sharer/sharer.php?u=http%3A//onesecondhaspassed.online',
