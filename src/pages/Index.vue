@@ -106,7 +106,6 @@ export default {
       this.app.creator = author
       this.app.cordovaId = cordovaId
 
-      console.log(this.app)
       this.start = new Date()
       this.timer = setInterval(function () {
         me.seconds = me.seconds + 1
@@ -168,7 +167,7 @@ export default {
     },
     doShare (url) {
       let title = 'IT\'S USELESS WEB!'
-      let msg = 'IT\'S USELESS WEB! MUDA MUDA MUDA MUDA MUDA ON ' + url
+      let msg = 'IT\'S USELESS WEB! MUDA MUDA MUDA MUDA MUDA'
       this.share(title, msg, url)
     },
     share (title, text, url) {
