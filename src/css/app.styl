@@ -12,3 +12,25 @@
 .bg-subtitle {
   background-color: rgba(0,0,0,0.3);
 }
+
+.menacing {
+  left: 0;
+  top: 10%;
+  // transform: translate(0%, -50%);
+  animation: float 20s ease-in-out infinite;
+  img {
+    width: 40vw;
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(25%);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}

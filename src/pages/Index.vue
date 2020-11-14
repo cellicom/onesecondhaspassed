@@ -2,6 +2,13 @@
   <q-page class="flex flex-center bg-dio" :style="seconds > 0 ? 'background-image: url(\'./dio.jpg\');' : 'background-image: none;'">
       <q-toolbar class="fixed-top bg-transparent full-width">
         <q-btn
+          @click="menacing = !menacing"
+          color="yellow"
+          flat
+          icon="img:menacing_icon_single_yellow.png"
+          >
+        </q-btn>
+        <q-btn
           @click="info()"
           color="yellow"
           flat
@@ -33,6 +40,9 @@
         </q-btn>
       </q-toolbar>
       <template v-if="seconds > 0">
+        <div class="absolute menacing" v-if="menacing">
+          <img src="menacing.png">
+        </div>
         <div class="q-pa-md absolute-bottom bg-subtitle">
           <div class="text-h6 q-mb-sm text-center text-white">{{ secondsHasPassed() }}</div>
         </div>
@@ -64,6 +74,7 @@ export default {
   data () {
     return {
       app: {},
+      menacing: true,
       link: {
         playstore: 'https://play.google.com/store/apps/details?id=online.onesecondhaspassed.app',
         donate: 'https://www.paypal.com/paypalme/cellicom',
