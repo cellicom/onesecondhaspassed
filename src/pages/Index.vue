@@ -1,5 +1,5 @@
 <template>
-  <q-page class="flex flex-center bg-dio" :style="seconds > 0 ? 'background-image: url(\'./dio.jpg\');' : 'background-image: none;'">
+  <q-page class="flex flex-center bg-dio overflow-hidden" style="background-image: url('./dio.jpg');">
       <q-toolbar class="fixed-top bg-transparent full-width">
         <q-btn
           @click="menacing = !menacing"
@@ -165,6 +165,8 @@ export default {
       let otherFunction = function () {
         me.openURL(me.link.donate)
       }
+      other = undefined
+      otherFunction = undefined
       this.doAlertHtml(msg, title, other, otherFunction)
     },
     copyStringToClipboard (str) {
