@@ -165,8 +165,6 @@ export default {
       let otherFunction = function () {
         me.openURL(me.link.donate)
       }
-      other = undefined
-      otherFunction = undefined
       this.doAlertHtml(msg, title, other, otherFunction)
     },
     copyStringToClipboard (str) {
