@@ -1,8 +1,8 @@
 {
   "name": "onesecondhaspassed",
-  "version": "0.0.1",
-  "build": "014",
-  "cordovaId": "online.onesecondhaspassed.app",
+  "version": "1.0.0",
+  "build": "015",
+  "cordovaId": "diobrando.onesecondhaspassed.app",
   "description": "IT'S USELESS WEB! Dio Brando: One second has passed. Two seconds have passed. Three seconds have passed. Four seconds have passed. Five seconds have passed...",
   "productName": "One Second Has Passed",
   "author": "Angelo Marano <marano.angelo@gmail.com>",

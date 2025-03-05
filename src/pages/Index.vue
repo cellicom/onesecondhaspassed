@@ -14,6 +14,7 @@
           flat
           icon="info">
         </q-btn>
+        <!--
         <q-btn
           color="yellow"
           flat
@@ -26,18 +27,21 @@
           icon="mdi-twitter"
           @click="openURL(link.twitter)">
         </q-btn>
+        -->
         <q-btn
           color="yellow"
           flat
           icon="share"
           @click="doShare(link.url)">
         </q-btn>
+        <!--
         <q-btn
           color="yellow"
           flat
           icon="mdi-google-play"
           @click="openURL(link.playstore)">
         </q-btn>
+        -->
       </q-toolbar>
       <template v-if="seconds > 0">
         <div class="absolute menacing" v-if="menacing">
