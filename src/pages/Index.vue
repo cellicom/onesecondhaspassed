@@ -164,6 +164,7 @@ export default {
       msg += '' + this.app.subname.replace('!', '!<br><em>') + '</em>'
       msg += '<br><br><strong>' + this.app.name + '</strong> version ' + this.app.version + ' (' + this.app.build + ')'
       msg += '<br><br>Coded with <span style="color: red">&#9829;</span> by : <a href="mailto:marano.angelo@gmail.com" class="text-bold">Angelo Marano</a>'
+      msg += '<br><br><em>All rights reserved to Hirohiko Araki, Lucky Land & David Productions</em>'
       let title = 'About'
       let other = '🍺 Donate'
       let otherFunction = function () {
