@@ -2,7 +2,7 @@
   "name": "online.onesecondhaspassed.app",
   "displayName": "One Second Has Passed",
   "version": "1.0.0",
-  "description": "A sample Apache Cordova application that responds to the deviceready event.",
+  "description": "IT'S USELESS WEB! Dio Brando: One second has passed. Two seconds have passed. Three seconds have passed. Four seconds have passed. Five seconds have passed...",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -10,15 +10,12 @@
   "keywords": [
     "ecosystem:cordova"
   ],
-  "author": "Apache Cordova Team",
-  "license": "Apache-2.0",
+  "author": "Angelo Marano <marano.angelo@gmail.com>",
   "devDependencies": {
-    "cordova-android": "^9.0.0",
-    "cordova-plugin-whitelist": "^1.3.4"
+    "cordova-android": "^15.1.0"
   },
   "cordova": {
     "plugins": {
-      "cordova-plugin-whitelist": {},
       "cordova-plugin-web-share": {}
     },
     "platforms": [
@@ -26,7 +23,6 @@
     ]
   },
   "dependencies": {
-    "cordova-plugin-web-share": "1.2.0",
-    "cordova-support-android-plugin": "1.0.2"
+    "cordova-plugin-web-share": "1.2.0"
   }
 }

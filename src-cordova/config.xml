@@ -2,8 +2,8 @@
 <widget id="online.onesecondhaspassed.app" version="0.0.1" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
     <name>One Second Has Passed</name>
     <description>IT'S USELESS WEB! Dio Brando: One second has passed. Two seconds have passed. Three seconds have passed. Four seconds have passed. Five seconds have passed...</description>
-    <author email="dev@cordova.apache.org" href="http://cordova.io">
-        Apache Cordova Team
+    <author email="marano.angelo@gmail.com">
+        Angelo Marano
     </author>
     <content src="index.html" />
     <access origin="*" />

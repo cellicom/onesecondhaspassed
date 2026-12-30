@@ -1,14 +1,9 @@
 <template>
-  <div id="q-app">
-    <router-view />
-  </div>
+  <router-view />
 </template>
-<script>
 
+<script>
 export default {
-  name: 'App',
-  created () {
-    window.mainVue = this
-  }
+  name: 'App'
 }
 </script>

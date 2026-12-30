@@ -1,11 +1,10 @@
-// app global css in Stylus form
+/* app global css */
 
 .bg-dio {
   background-position: center;
   background-repeat: no-repeat;
-  background-size cover;
+  background-size: cover;
   background-color: black;
-  -webkit-transition: all 1s fade;
   transition: all 1s ease;
 }
 
@@ -16,21 +15,22 @@
 .menacing {
   left: 0;
   top: 10%;
-  // transform: translate(0%, -50%);
+  /* transform: translate(0%, -50%); */
   animation: float 20s ease-in-out infinite;
-  img {
-    width: 40vw;
-  }
+}
+
+.menacing img {
+  width: 40vw;
 }
 
 @keyframes float {
   0% {
-    transform: translatey(0px);
+    transform: translateY(0px);
   }
   50% {
-    transform: translatey(25%);
+    transform: translateY(25%);
   }
   100% {
-    transform: translatey(0px);
+    transform: translateY(0px);
   }
 }
