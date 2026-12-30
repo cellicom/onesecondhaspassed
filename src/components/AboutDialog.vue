@@ -9,8 +9,8 @@
         <p>IT'S USELESS WEB!<br><em>{{ description.replace("IT'S USELESS WEB!", '') }}</em></p>
         <p>
           <strong>{{ productName }}</strong> version {{ version }} ({{ build }})<br>
-          Coded with <span class="text-red">&#9829;</span> by
-          <a :href="`mailto:${email}`" class="text-bold">Angelo Marano</a>
+          Created with <span class="text-red">&#9829;</span> by
+          <a href="https://linktr.ee/cellicom" target="_blank" rel="noopener" class="text-bold">cellicom</a>
         </p>
 
         <div class="text-subtitle1 text-bold">Disclaimer</div>
@@ -26,8 +26,8 @@
           The licenses listed below do not cover this material.
         </p>
         <p>
-          Rights holders who want some content removed can write to
-          <a :href="`mailto:${email}`">{{ email }}</a>.
+          Rights holders who want some content removed can get in touch through
+          <a href="https://linktr.ee/cellicom" target="_blank" rel="noopener">linktr.ee/cellicom</a>.
         </p>
         <p>
           The app is provided "as is", without warranty of any kind. The author is not liable
@@ -45,7 +45,7 @@
 
         <div class="text-subtitle1 text-bold">Project license</div>
         <p>
-          &copy; 2020-2026 Angelo Marano. You are free to use, copy, modify and share this
+          &copy; 2020-2026 cellicom. You are free to use, copy, modify and share this
           project. It is provided "as is", without warranty of any kind. A credit to the
           author is appreciated, but not required.
         </p>
@@ -106,7 +106,7 @@ import { build, description, productName, version } from '../../package.json'
 export default {
   name: 'AboutDialog',
   data () {
-    return { build, description, productName, version, email: 'marano.angelo@gmail.com' }
+    return { build, description, productName, version }
   }
 }
 </script>

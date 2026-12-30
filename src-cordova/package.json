@@ -10,7 +10,7 @@
   "keywords": [
     "ecosystem:cordova"
   ],
-  "author": "Angelo Marano <marano.angelo@gmail.com>",
+  "author": "cellicom (https://linktr.ee/cellicom)",
   "devDependencies": {
     "cordova-android": "^15.1.0"
   },
